@@ -358,14 +358,44 @@ document.querySelectorAll('#sld [data-count]').forEach(el => {
  <form class="card g" id="ganti" hidden><input name="baru" type="password" minlength="8" placeholder="Password baru (min. 8)" required><button>Ganti password</button></form>
 </section>
 </main>
-<section style="max-width:900px;margin:40px auto 0;padding:0 16px">
-  <h2>Tiket Pesawat Rombongan (Group Booking)</h2>
-  <div class="card">
-    <p>Sufaraa Lintas Dunia melayani pemesanan tiket pesawat group untuk sekolah, kampus, pesantren, instansi, perusahaan, dan keluarga besar, rute domestik maupun internasional.</p>
-    <p style="margin-top:12px"><b>Berapa minimal peserta rombongan?</b><br>Mulai 10 penumpang (dewasa dan anak).</p>
-    <p style="margin-top:12px"><b>Bagaimana cara memesan?</b><br>Isi formulir dengan rute, tanggal, dan jumlah penumpang, lalu kami siapkan penawaran.</p>
-    <p style="margin-top:12px"><b>Berapa harga tiket group?</b><br>Mengikuti maskapai, rute, tanggal, dan ketersediaan kursi.</p>
-  </div>
+<section id="faq" style="max-width:900px;margin:40px auto 0;padding:0 16px">
+<style>
+#sld #faq h2{margin:36px 0 18px}
+#sld #faq details{background:#fff;border:1px solid #e7c873;border-radius:16px;margin-bottom:10px;box-shadow:0 8px 22px #0a3a8212}
+#sld #faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;font-weight:800;color:#0a2f73}
+#sld #faq summary::-webkit-details-marker{display:none}
+#sld #faq summary:after{content:"+";font-size:22px;line-height:1;color:#c8901f}
+#sld #faq details[open] summary:after{content:"−"}
+#sld #faq details p{padding:0 18px 16px}
+</style>
+
+<h2>Layanan Kami</h2>
+
+<details open><summary>✈️ Tiket Pesawat Perorangan dan Rombongan</summary>
+<p>Tiket rute domestik dan internasional. Untuk rombongan mulai 10 penumpang, kami melayani sekolah, kampus, pesantren, instansi, perusahaan, dan keluarga besar.</p></details>
+
+<details><summary>📄 Tiket Dummy (Reservasi untuk Visa)</summary>
+<p>Reservasi kursi dengan kode booking sebagai rencana perjalanan saat mengurus visa.</p></details>
+
+<details><summary>🏨 Reservasi Hotel</summary>
+<p>Pemesanan hotel dalam dan luar negeri, untuk perorangan maupun rombongan, sesuai tanggal dan anggaran Anda.</p></details>
+
+<details><summary>📱 Pulsa dan Paket Data</summary>
+<p>Pengisian pulsa dan paket data berbagai operator.</p></details>
+
+<details><summary>🕋 Visa Umroh</summary>
+<p>Pengurusan visa bagi jemaah umroh mandiri melalui mitra berizin resmi.</p></details>
+
+<h2>Pertanyaan Umum</h2>
+
+<details><summary>Bagaimana cara memesan?</summary>
+<p>Isi formulir dengan rute, tanggal, dan jumlah penumpang. Kami akan mengirimkan penawaran untuk Anda setujui.</p></details>
+
+<details><summary>Berapa harga tiket rombongan?</summary>
+<p>Harga mengikuti maskapai, rute, tanggal, dan ketersediaan kursi. Memesan lebih awal memberi lebih banyak pilihan.</p></details>
+
+<details><summary>Dokumen apa yang perlu disiapkan?</summary>
+<p>Identitas sesuai nama penumpang. Untuk penerbangan internasional diperlukan paspor, umumnya dengan masa berlaku minimal 6 bulan.</p></details>
 </section>
 <footer id="kontak" style="padding:26px 16px">
   <style>
